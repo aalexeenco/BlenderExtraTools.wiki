@@ -1,4 +1,4 @@
-Documentation is generated for each release using the [Sphinx](https://www.sphinx-doc.org/en/master/) tool on tag (`v?.?.?`) push and committed as sub-directories `./<tag>` to the `gh-pages` branch to be deployed to GitHub Pages.
+Documentation is generated for each release using the [Sphinx](https://www.sphinx-doc.org/en/master/) tool on tag (`v?.?.?`) push and committed as sub-directories `./<tag>` to the `gh-pages` branch to be deployed to GitHub Pages. Development of landing/home page and related assets is done on `gh-pages-home` branch which is merged to `gh-pages` branch on each release of landing/home page.
 
 Documentation sources are located in the `docs/source` sub-directory.
 
